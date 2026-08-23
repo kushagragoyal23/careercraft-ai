@@ -88,3 +88,70 @@ AI generates structured roadmap
 Response is parsed
             ↓
 Personalized roadmap is displayed
+
+User input 
+Goal
+Current Level
+Available Time
+Background (optional)
+
+Roadmap output 
+Overview
+   ↓
+Phase 1
+   ↓
+Phase 2
+   ↓
+Phase 3
+   ↓
+Final Goal
+   ↓
+Pro Tips
+
+🧠 AI Architecture
+
+CAREERCRAFT AI uses a server-side AI generation workflow.
+
+The user's input is sent from the frontend to a server function. The server validates the input and sends the required information to the AI model through the Lovable AI Gateway.
+
+The AI response is structured as JSON, parsed by the server, and returned to the frontend where it is rendered as roadmap cards.
+
+React Frontend
+      ↓
+Client Validation
+      ↓
+TanStack Start Server Function
+      ↓
+Zod Validation
+      ↓
+Lovable AI Gateway
+      ↓
+Google Gemini
+      ↓
+Structured JSON Response
+      ↓
+Roadmap UI
+
+🛠️ Tech Stack
+
+Frontend
+
+React 19
+TanStack Router
+TanStack Start
+Tailwind CSS
+HTML5 Canvas
+Zod
+
+AI
+
+Lovable AI Gateway
+Google Gemini
+
+Development
+
+TypeScript
+Git
+GitHub
+Lovable
+
